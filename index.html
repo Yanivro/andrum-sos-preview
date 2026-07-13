@@ -176,6 +176,27 @@
   .skeleton .placeholder-cta{display:inline-block; margin-top:16px; font-family:var(--sans);
     background:rgba(107,136,145,.16); color:var(--slate-d); font-weight:500;
     border:1px dashed var(--slate); border-radius:11px; padding:12px 26px; font-size:1rem}
+
+  /* ============ FAQ (accordion) ============ */
+  .faq{padding:clamp(56px,8vw,104px) clamp(24px,5vw,64px)}
+  .faq-inner{max-width:720px; margin:0 auto}
+  .faq h2{margin:0 0 clamp(22px,3.4vw,40px); font-family:var(--serif); font-weight:500;
+    letter-spacing:0; text-align:center; text-wrap:balance;
+    font-size:clamp(1.9rem,4vw,2.9rem); line-height:1.14; color:var(--brown)}
+  .faq details{border-top:1px solid rgba(107,136,145,.24)}
+  .faq details:last-of-type{border-bottom:1px solid rgba(107,136,145,.24)}
+  .faq summary{list-style:none; cursor:pointer; position:relative;
+    padding:clamp(18px,2.4vw,24px) 44px clamp(18px,2.4vw,24px) 0;
+    font-family:var(--serif); font-weight:500; font-size:clamp(1.2rem,2vw,1.5rem);
+    line-height:1.3; color:var(--brown)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+"; position:absolute; right:6px; top:50%; transform:translateY(-50%);
+    font-family:var(--sans); font-weight:300; font-size:1.7rem; color:var(--slate); line-height:1}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq summary:focus-visible{outline:2px solid var(--slate-d); outline-offset:3px; border-radius:4px}
+  .faq .answer{padding:0 0 clamp(20px,2.6vw,28px); max-width:62ch;
+    font-size:clamp(1.05rem,1.45vw,1.2rem); line-height:1.68; color:var(--ink-soft)}
+  .faq .answer p{margin:0}
 </style>
 </head>
 <body>
@@ -337,18 +358,41 @@
   </div>
 </section>
 
-<!-- 11. FAQ (placeholder) -->
-<section class="skeleton" id="sec-faq">
-  <div class="skeleton-inner">
-    <p class="tag">11 · Placeholder · to be written</p>
-    <h2>The questions you're probably asking. <span class="provisional">(provisional title)</span></h2>
-    <p class="role">SB7 FAQ · objection-handling. Build as a collapsed ACCORDION (trust without scroll cost). Full set in sos-pack-faq.md.</p>
-    <ul>
-      <li>Why can't I just buy one practice? (the package logic, restated warmly)</li>
-      <li>Is this therapy? / Do I need any experience?</li>
-      <li>What if it doesn't work for me? (14-day refund)</li>
-      <li>How do I access it? How long are the practices? Do I need anything?</li>
-    </ul>
+<!-- 11. FAQ (accordion — GATED + LOCKED 2026-07-13) -->
+<section class="faq" id="sec-faq">
+  <div class="faq-inner">
+    <h2>The questions you're probably asking.</h2>
+
+    <details>
+      <summary>Why can't I just buy the one practice I matched with?</summary>
+      <div class="answer"><p>Because you are not one feeling, and the hard nights don't arrive one at a time. Tonight it's the message. Another time it's the silence, or the jealousy, or the numbness. Each of the seven is built for a different state, and underneath they all train the same thing: letting your breath lead your body back before the spiral takes over. Buy one and you're covered for one kind of night. Get the pack and the right practice is already there, whichever state shows up, and over time the way back becomes a reflex you own. That's why it's $19 for all seven.</p></div>
+    </details>
+
+    <details>
+      <summary>Is this therapy?</summary>
+      <div class="answer"><p>No. Therapy talks to your mind, usually days after the hard moment. This is for the moment itself, at 11:47pm when your chest is already tight and no one's awake to call. You press play, and your body goes first, before the thinking. It isn't a replacement for therapy. It's the thing to reach for when therapy isn't in the room.</p></div>
+    </details>
+
+    <details>
+      <summary>I've tried breathwork before and it didn't help. Why would this?</summary>
+      <div class="answer"><p>Most breathwork asks you to already be calm enough to do it right. This starts where you are, in the state you're in. The quiz names that state, and each practice is made for one specific version of the wave, so you're not guessing which technique or fighting to concentrate. A voice leads the breath. You follow.</p></div>
+    </details>
+
+    <details>
+      <summary>Do I need any experience, or anything special? How long do they take?</summary>
+      <div class="answer"><p>No experience, no gear, nothing to set up. If you can put in one earbud and press play, you can do this. Each one runs about seven minutes, made for the middle of a spiral and not a spare afternoon, so it's something you can do with shaking hands and no time.</p></div>
+    </details>
+
+    <details>
+      <summary>Is this a subscription? How do I get it?</summary>
+      <div class="answer"><p>It's a one-time $19 for all seven, yours for good. No subscription, no renewals, nothing that bills you again. The moment you pay, you get access in your browser, nothing to download. Open it on your phone and save it where your thumb already goes, so when it hits, it's one tap away.</p></div>
+    </details>
+
+    <details>
+      <summary>What if it doesn't help me?</summary>
+      <div class="answer"><p>Then email us within 14 days and we'll send your money back. No form, no reason to give. The only way to know if it reaches you is to have it there the next time the wave comes.</p></div>
+    </details>
+
   </div>
 </section>
 
