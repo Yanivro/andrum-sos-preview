@@ -215,17 +215,27 @@
   .how-list li::before{content:""; position:absolute; left:4px; top:.62em; width:7px; height:7px;
     border-radius:50%; background:var(--slate)}
   .how-list strong{color:var(--brown); font-weight:600}
-  .table-lead{margin:clamp(32px,4.2vw,48px) auto 12px; max-width:680px; text-align:center;
-    font-family:var(--serif); font-style:italic; font-size:1.18rem; color:var(--brown)}
-  .table-wrap{overflow-x:auto; max-width:680px; margin:0 auto}
-  .practice-table{border-collapse:collapse; width:100%; font-size:clamp(.95rem,1.3vw,1.05rem)}
-  .practice-table th{text-align:left; font-family:var(--sans); font-size:.76rem;
-    text-transform:uppercase; letter-spacing:.14em; color:var(--slate-d); font-weight:700;
-    padding:0 14px 10px 0; border-bottom:1px solid rgba(107,136,145,.30); white-space:nowrap}
-  .practice-table td{padding:12px 14px 12px 0; border-bottom:1px solid rgba(107,136,145,.16);
-    color:var(--ink-soft); vertical-align:top}
-  .practice-table tr:last-child td{border-bottom:none}
-  .practice-table td strong{color:var(--brown); font-weight:600; white-space:nowrap}
+  /* ============ THE SEVEN (state -> practice cards) ============ */
+  .seven{padding:clamp(56px,8vw,104px) clamp(24px,5vw,64px)}
+  .seven-inner{max-width:1080px; margin:0 auto}
+  .seven .seven-label{text-align:center; margin:0 0 14px}
+  .seven h2{margin:0 0 .45em; font-family:var(--serif); font-weight:500; letter-spacing:0;
+    text-align:center; text-wrap:balance;
+    font-size:clamp(1.9rem,4vw,2.9rem); line-height:1.14; color:var(--brown)}
+  .seven-lead{max-width:46ch; margin:0 auto clamp(30px,4vw,46px); text-align:center;
+    font-size:clamp(1.02rem,1.4vw,1.14rem); line-height:1.6; color:var(--ink-soft)}
+  .seven-grid{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap;
+    justify-content:center; gap:clamp(14px,1.8vw,20px)}
+  .pcard{flex:1 1 262px; max-width:340px; display:flex; flex-direction:column; gap:9px;
+    background:rgba(255,255,255,.58); border:1px solid rgba(107,136,145,.22);
+    border-radius:14px; padding:clamp(20px,2.2vw,26px);
+    box-shadow:0 1px 2px rgba(61,43,31,.04)}
+  .pnum{margin:0; font-family:var(--sans); font-size:.69rem; font-weight:700;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--slate)}
+  .pcard h3{margin:0; font-family:var(--serif); font-weight:500; letter-spacing:0;
+    font-size:clamp(1.3rem,1.9vw,1.58rem); line-height:1.16; color:var(--brown)}
+  .pdesc{margin:0; padding-top:11px; border-top:1px solid rgba(107,136,145,.18);
+    font-size:.97rem; line-height:1.55; color:var(--ink-soft)}
 </style>
 </head>
 <body>
@@ -330,31 +340,59 @@
       <li><strong>And that's why it's seven, not one.</strong> Anger isn't anxiety. They feel nothing alike in the body, so they need different breath. That's why these aren't meditations: each one is matched to the state you're in.</li>
       <li><strong>It's already on your phone when the state changes.</strong> The quiz finds the one you need tonight, and use it enough, the way back gets shorter.</li>
     </ul>
-
-    <p class="table-lead">When you feel… the practice that meets it</p>
-    <div class="table-wrap">
-      <table class="practice-table">
-        <thead>
-          <tr><th scope="col">When you feel…</th><th scope="col">The practice</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Panic after a message</td><td><strong>Practice 1</strong> · sharp, fast breath to interrupt the spiral</td></tr>
-          <tr><td>Racing thoughts, the loop</td><td><strong>Practice 2</strong> · a rhythm to anchor the mind</td></tr>
-          <tr><td>Shame, collapse</td><td><strong>Practice 3</strong> · slow, rhythmic breath, gentle activation</td></tr>
-          <tr><td>Jealousy, threat</td><td><strong>Practice 4</strong> · extended exhale, gradual release</td></tr>
-          <tr><td>Urge to text, adrenaline</td><td><strong>Practice 5</strong> · movement and breath to burn the charge</td></tr>
-          <tr><td>Freeze, numbness</td><td><strong>Practice 6</strong> · slow 3-part breath, zero force</td></tr>
-          <tr><td>Anger</td><td><strong>Practice 7</strong> · release valve first, then downshift</td></tr>
-        </tbody>
-      </table>
-    </div>
   </div>
 </section>
 
-<!-- 8. WHO MADE THIS (founders — placeholder) -->
+<!-- 8. THE SEVEN (state -> practice) -->
+<section class="seven" id="sec-seven">
+  <div class="seven-inner">
+    <p class="eyebrow ui seven-label">The seven</p>
+    <h2>Seven practices. One for each way the wave hits.</h2>
+    <p class="seven-lead">Find the state you're in. The one built for it is already there.</p>
+    <ul class="seven-grid">
+      <li class="pcard">
+        <p class="pnum">Practice 01</p>
+        <h3>Panic after a message</h3>
+        <p class="pdesc">Sharp, fast breath to interrupt the spiral.</p>
+      </li>
+      <li class="pcard">
+        <p class="pnum">Practice 02</p>
+        <h3>Racing thoughts, the loop</h3>
+        <p class="pdesc">A rhythm to anchor the mind.</p>
+      </li>
+      <li class="pcard">
+        <p class="pnum">Practice 03</p>
+        <h3>Shame, collapse</h3>
+        <p class="pdesc">Slow, rhythmic breath, gentle activation.</p>
+      </li>
+      <li class="pcard">
+        <p class="pnum">Practice 04</p>
+        <h3>Jealousy, threat</h3>
+        <p class="pdesc">Extended exhale, gradual release.</p>
+      </li>
+      <li class="pcard">
+        <p class="pnum">Practice 05</p>
+        <h3>Urge to text, adrenaline</h3>
+        <p class="pdesc">Movement and breath to burn the charge.</p>
+      </li>
+      <li class="pcard">
+        <p class="pnum">Practice 06</p>
+        <h3>Freeze, numbness</h3>
+        <p class="pdesc">Slow 3-part breath, zero force.</p>
+      </li>
+      <li class="pcard">
+        <p class="pnum">Practice 07</p>
+        <h3>Anger</h3>
+        <p class="pdesc">Release valve first, then downshift.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 9. WHO MADE THIS (founders — placeholder) -->
 <section class="skeleton" id="sec-makers">
   <div class="skeleton-inner">
-    <p class="tag">8 · Placeholder · to be written · (founders / who created this)</p>
+    <p class="tag">9 · Placeholder · to be written · (founders / who created this)</p>
     <h2>We made this because we needed it. <span class="provisional">(provisional title)</span></h2>
     <p class="role">SB7 Guide — EMPATHY half (the makers). The human, non-corporate trust anchor. Three women, lived experience.</p>
     <ul>
@@ -367,10 +405,10 @@
   </div>
 </section>
 
-<!-- 9. THE PLAN + OFFER + AGREEMENT (placeholder) -->
+<!-- 10. THE PLAN + OFFER + AGREEMENT (placeholder) -->
 <section class="skeleton" id="sec-offer">
   <div class="skeleton-inner">
-    <p class="tag">9 · Placeholder · to be written</p>
+    <p class="tag">11 · Placeholder · to be written</p>
     <h2>Getting started takes about a minute. <span class="provisional">(provisional title)</span></h2>
     <p class="role">SB7 Plan (3 steps) + Offer + Agreement + direct Call to Action.</p>
     <ul>
@@ -383,7 +421,7 @@
   </div>
 </section>
 
-<!-- 10. SUCCESS CLOSE (placeholder) -->
+<!-- 11. SUCCESS CLOSE (placeholder) -->
 <section class="skeleton cool" id="sec-success">
   <div class="skeleton-inner">
     <p class="tag">10 · Placeholder · to be written</p>
@@ -399,7 +437,7 @@
   </div>
 </section>
 
-<!-- 11. FAQ (accordion — GATED + LOCKED 2026-07-13) -->
+<!-- 12. FAQ (accordion — GATED + LOCKED 2026-07-13) -->
 <section class="faq" id="sec-faq">
   <div class="faq-inner">
     <h2>The questions you're probably asking.</h2>
